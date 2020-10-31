@@ -1,0 +1,3 @@
+Welcome to the DeepLearning-101 wiki!
+
+The slides and accompanying jupyter notebooks are intended as an short introductory course for Deep Learning. The purpose is not to train the students to become an AI engineer or practitioner, but just to whet their appetite to seek their own path for learning. Thus, the approach is a top-down by first giving 'what' (what we want to achieve) before 'how' (the method to get there). Welcome to the big world of AI!
